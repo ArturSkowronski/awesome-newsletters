@@ -325,7 +325,6 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 
 - [Awesome Kotlin Newsletter](https://kotlin.libhunt.com/newsletter). A weekly overview of the most popular Kotlin news, articles and libraries.
 - [Kotlin Weekly](http://www.kotlinweekly.net/). The weekly newsletter for Kotlin developers, with articles, libraries, videos and podcasts from the Kotlin environment.
-- [JVM Weekly](https://www.jvm-weekly.com/). Weekly news and articles covering Java, Kotlin, Scala, and modern JVM technologies like GraalVM and Quarkus.
 
 ### Lua
 
